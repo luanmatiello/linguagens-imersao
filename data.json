@@ -1,0 +1,381 @@
+[
+  {
+    "nome": "JavaScript",
+    "descricao": "O JS é a linguagem da web",
+    "ano": "1995",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+  },
+  {
+    "nome": "Python",
+    "descricao": "Ciência de dados e IA",
+    "ano": "1991",
+    "link": "https://docs.python.org/3/"
+  },
+  {
+    "nome": "Java",
+    "descricao": "Linguagem versátil para aplicações corporativas e Android.",
+    "ano": "1995",
+    "link": "https://docs.oracle.com/en/java/"
+  },
+  {
+    "nome": "C#",
+    "descricao": "Desenvolvimento de aplicações Windows, web e jogos com .NET.",
+    "ano": "2000",
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+  },
+  {
+    "nome": "Go",
+    "descricao": "Linguagem do Google, focada em simplicidade e concorrência.",
+    "ano": "2009",
+    "link": "https://go.dev/doc/"
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Foco em segurança, velocidade e programação concorrente.",
+    "ano": "2010",
+    "link": "https://www.rust-lang.org/pt-BR/learn"
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Superset do JavaScript que adiciona tipagem estática.",
+    "ano": "2012",
+    "link": "https://www.typescriptlang.org/docs/"
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna, estaticamente tipada, que roda na JVM e é amplamente usada para desenvolvimento Android e backend.",
+    "ano": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "android",
+      "jvm",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação desenvolvida pela Apple para criar aplicativos para iOS, macOS, watchOS e tvOS.",
+    "ano": "2014",
+    "link": "https://www.swift.org/",
+    "tags": [
+      "linguagem de programação",
+      "ios",
+      "apple",
+      "mobile"
+    ]
+  },
+  {
+    "nome": "React",
+    "descricao": "Biblioteca JavaScript declarativa e eficiente para construir interfaces de usuário, mantida pelo Facebook (Meta).",
+    "ano": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "frontend",
+      "biblioteca",
+      "ui",
+      "web"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Framework de desenvolvimento front-end mantido pelo Google para construir Single Page Applications (SPAs) complexas e escaláveis.",
+    "ano": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "frontend",
+      "framework",
+      "spa",
+      "web"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo para a construção de interfaces de usuário, conhecido por sua simplicidade e facilidade de integração.",
+    "ano": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "frontend",
+      "framework",
+      "reatividade",
+      "web"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Ambiente de execução JavaScript open-source e cross-platform, usado para executar código JavaScript no lado do servidor.",
+    "ano": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "backend",
+      "runtime",
+      "servidores",
+      "javascript"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Framework que simplifica a criação de aplicações Spring, focando em convenção sobre configuração para microsserviços.",
+    "ano": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "backend",
+      "framework",
+      "microsserviços",
+      "java"
+    ]
+  },
+  {
+    "nome": "Django",
+    "descricao": "Framework web de alto nível para desenvolvimento rápido, focado em pragmatismo e clean design (DRY principle).",
+    "ano": "2005",
+    "link": "https://www.djangoproject.com/",
+    "tags": [
+      "backend",
+      "framework",
+      "web",
+      "orm"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Framework React que permite renderização do lado do servidor (SSR), geração de sites estáticos e criação de aplicações full-stack.",
+    "ano": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "frontend",
+      "framework",
+      "ssr",
+      "fullstack",
+      "react"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma para desenvolver, enviar e executar aplicações dentro de contêineres leves e portáteis.",
+    "ano": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "devops",
+      "containerização",
+      "virtualização",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Kubernetes (K8s)",
+    "descricao": "Sistema open-source para automação de implantação, dimensionamento e gerenciamento de aplicações em contêineres.",
+    "ano": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "devops",
+      "orquestração",
+      "nuvem",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite definir e provisionar infraestrutura usando arquivos de configuração.",
+    "ano": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "devops",
+      "iac",
+      "nuvem",
+      "automação"
+    ]
+  },
+  {
+    "nome": "AWS",
+    "descricao": "Amazon Web Services, a plataforma de nuvem mais abrangente e amplamente adotada do mundo, oferecendo mais de 200 serviços.",
+    "ano": "2006",
+    "link": "https://aws.amazon.com/",
+    "tags": [
+      "nuvem",
+      "infraestrutura",
+      "paas",
+      "serviços"
+    ]
+  },
+  {
+    "nome": "Azure",
+    "descricao": "Plataforma de serviços em nuvem da Microsoft, oferecendo serviços para computação, redes, armazenamento e análise.",
+    "ano": "2010",
+    "link": "https://azure.microsoft.com/",
+    "tags": [
+      "nuvem",
+      "microsoft",
+      "paas",
+      "iaas"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, conhecido por sua flexibilidade e escalabilidade horizontal.",
+    "ano": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de gerenciamento de banco de dados relacional (SQL) open source, robusto e altamente extensível.",
+    "ano": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "sql",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Armazenamento de estrutura de dados em memória, usado como cache, banco de dados e message broker.",
+    "ano": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "cache",
+      "memória",
+      "mensageria"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída, usada para construir pipelines de dados em tempo real e aplicativos de streaming.",
+    "ano": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming",
+      "mensageria",
+      "dados",
+      "distribuído"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta para APIs desenvolvida pelo Facebook, permitindo que os clientes solicitem exatamente os dados de que precisam.",
+    "ano": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "protocolo",
+      "frontend",
+      "dados"
+    ]
+  },
+  {
+    "nome": "Flutter",
+    "descricao": "UI toolkit do Google para a construção nativa de aplicativos compilados e multiplataforma a partir de um único código-fonte (Dart).",
+    "ano": "2017",
+    "link": "https://flutter.dev/",
+    "tags": [
+      "mobile",
+      "cross-platform",
+      "ui toolkit",
+      "dart"
+    ]
+  },
+  {
+    "nome": "Dart",
+    "descricao": "Linguagem de programação otimizada para o cliente, focada em desenvolvimento rápido em qualquer plataforma.",
+    "ano": "2011",
+    "link": "https://dart.dev/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "frontend",
+      "compilação"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Framework compilável que move o trabalho reativo do navegador para a etapa de compilação, resultando em código rápido e leve.",
+    "ano": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "frontend",
+      "framework",
+      "compilador",
+      "reatividade"
+    ]
+  },
+  {
+    "nome": "Ansible",
+    "descricao": "Ferramenta de automação e gerenciamento de configuração que usa SSH e não requer agentes em máquinas remotas.",
+    "ano": "2012",
+    "link": "https://www.ansible.com/",
+    "tags": [
+      "devops",
+      "automação",
+      "gerenciamento de configuração",
+      "iac"
+    ]
+  },
+  {
+    "nome": "Prometheus",
+    "descricao": "Sistema de monitoramento e alerta de código aberto, usado amplamente em ambientes de microsserviços e Kubernetes.",
+    "ano": "2012",
+    "link": "https://prometheus.io/",
+    "tags": [
+      "devops",
+      "monitoramento",
+      "observabilidade",
+      "sre"
+    ]
+  },
+  {
+    "nome": "Solidity",
+    "descricao": "Linguagem de programação orientada a contratos para implementação de lógica de negócios em contratos inteligentes em plataformas como Ethereum.",
+    "ano": "2014",
+    "link": "https://soliditylang.org/",
+    "tags": [
+      "blockchain",
+      "linguagem de programação",
+      "smart contracts",
+      "ethereum"
+    ]
+  },
+  {
+    "nome": "HTML",
+    "descricao": "Linguagem de marcação para criar a estrutura de páginas web.",
+    "ano": "1993",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/HTML",
+    "tags": [
+      "frontend",
+      "marcação",
+      "web",
+      "estrutura"
+    ]
+  },
+  {
+    "nome": "CSS",
+    "descricao": "Linguagem de folha de estilos para descrever a apresentação de um documento escrito em HTML.",
+    "ano": "1996",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/CSS",
+    "tags": [
+      "frontend",
+      "estilo",
+      "web",
+      "design"
+    ]
+  },
+  {
+    "nome": "SCSS (Sass)",
+    "descricao": "Pré-processador CSS que adiciona recursos como variáveis, aninhamento e mixins para tornar o CSS mais poderoso.",
+    "ano": "2006",
+    "link": "https://sass-lang.com/",
+    "tags": [
+      "frontend",
+      "pré-processador",
+      "css",
+      "estilo"
+    ]
+  }
+]
